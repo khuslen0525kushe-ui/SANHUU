@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+<meta charset="utf-8">
+<title>FinancialKitten — Санхүүгийн боловсрол</title>
+<meta name="claude:search" content="FinancialKitten: санхүүгийн боловсролын монгол хэлтэй вебсайт, мөнгө барьсан цагаан муур лого, цэнхэр ногоон цагаан өнгөтэй. Төсөв, хуримтлал, зээл, хөрөнгө оруулалт, залилангаас сэргийлэх хичээл, хуримтлалын тооцоолуур, мэдлэгийн судалгаа, эможи үнэлгээтэй. Үсэг томруулах, харанхуй ба өндөр тодролтой горимтой, хүртээмжтэй.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root{--bg:#f1f9f6;--sf:#fff;--tx:#0b2545;--mu:#41566b;--pr:#0a5aa8;--prt:#fff;--ac:#0f7a4d;--bd:#c4dcd6;--ok:#0f7a4d;--hg:linear-gradient(135deg,#0a56a3,#0d7f55);--ht:#fff;--sh:0 6px 18px rgba(11,37,69,.10);--fs:100%;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]):not([data-theme="contrast"]){--bg:#0b1d2e;--sf:#12293d;--tx:#e8f4f0;--mu:#a9c0cc;--pr:#5bb4ff;--prt:#04111e;--ac:#5be0a0;--bd:#28465f;--ok:#5be0a0;--hg:linear-gradient(135deg,#0d3f70,#0c5c45);--ht:#fff;--sh:0 6px 18px rgba(0,0,0,.4)}}
+:root[data-theme="dark"]{--bg:#0b1d2e;--sf:#12293d;--tx:#e8f4f0;--mu:#a9c0cc;--pr:#5bb4ff;--prt:#04111e;--ac:#5be0a0;--bd:#28465f;--ok:#5be0a0;--hg:linear-gradient(135deg,#0d3f70,#0c5c45);--ht:#fff;--sh:0 6px 18px rgba(0,0,0,.4)}
+:root[data-theme="contrast"]{--bg:#000;--sf:#000;--tx:#fff;--mu:#fff;--pr:#66d9ff;--prt:#000;--ac:#7dff9a;--bd:#fff;--ok:#7dff9a;--hg:#000;--ht:#fff;--sh:none}
+html{font-size:var(--fs);scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--tx);font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;line-height:1.6;font-size:1rem}
+[data-space="1"] body{line-height:2;letter-spacing:.05em;word-spacing:.15em}
+[data-theme="contrast"] *{border-color:#fff}
+a{color:var(--pr)}
+:focus-visible{outline:3px solid var(--ac);outline-offset:2px}
+.skip{position:absolute;left:-999px;top:0;background:var(--pr);color:var(--prt);padding:.6rem 1rem;z-index:100}
+.skip:focus{left:8px;top:8px}
+.wrap{max-width:62rem;margin:0 auto;padding:0 1rem}
+header.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--sf);border-bottom:2px solid var(--bd)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:.6rem;flex-wrap:wrap;padding:.5rem 0}
+.brand{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.2rem;text-decoration:none;color:var(--tx)}
+.brand svg{width:3rem;height:3rem}
+nav ul{display:flex;gap:.2rem;flex-wrap:wrap;list-style:none;margin:0;padding:0}
+nav a{display:inline-block;padding:.5rem .7rem;border-radius:.5rem;text-decoration:none;font-weight:600;color:var(--tx)}
+nav a:hover{background:var(--bd)}
+button,.btn{font:inherit;min-height:44px;min-width:44px;padding:.5rem 1rem;border-radius:.6rem;border:2px solid var(--pr);background:var(--sf);color:var(--pr);font-weight:700;cursor:pointer}
+button:hover{background:var(--bd)}
+button.pri,.btn.pri{background:var(--pr);color:var(--prt)}
+button[aria-pressed="true"]{background:var(--pr);color:var(--prt)}
+button[aria-pressed="true"]::before{content:"✓ "}
+.a11y{background:var(--sf);border-bottom:2px solid var(--bd);padding:.6rem 0}
+.a11y .wrap{display:flex;gap:1rem;flex-wrap:wrap;align-items:center}
+.grp{display:flex;gap:.4rem;align-items:center;flex-wrap:wrap}
+.grp b{font-size:.9rem;color:var(--mu)}
+.hero{padding:3rem 0 2rem;display:grid;gap:1.5rem;grid-template-columns:1.3fr 1fr;align-items:center}
+.hero h1{font-size:2.3rem;line-height:1.2;margin:.2rem 0 1rem}
+.hero p{font-size:1.15rem;color:var(--mu)}
+.tag{display:inline-block;border:2px solid var(--ac);color:var(--ac);padding:.1rem .7rem;border-radius:2rem;font-weight:700}
+.card{background:var(--sf);border:2px solid var(--bd);border-radius:1rem;padding:1.2rem}
+.stats{display:grid;gap:.6rem}
+.stats div{display:flex;gap:.8rem;align-items:center;font-weight:600}
+.stats span{font-size:1.8rem}
+section{padding:2.2rem 0}
+h2{font-size:1.7rem;margin:0 0 .4rem}
+.lead{color:var(--mu);margin:0 0 1.2rem}
+.grid{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr))}
+details{background:var(--sf);border:2px solid var(--bd);border-radius:1rem;padding:.2rem 1rem}
+summary{cursor:pointer;font-weight:800;padding:.8rem 0;min-height:44px;font-size:1.1rem}
+details[open]{border-color:var(--pr)}
+details p,details li{color:var(--mu)}
+.steps{counter-reset:s;list-style:none;padding:0;display:grid;gap:.8rem}
+.steps li{counter-increment:s;display:flex;gap:.8rem;align-items:flex-start;background:var(--sf);border:2px solid var(--bd);border-radius:1rem;padding:.9rem}
+.steps li::before{content:counter(s);flex:none;width:2.2rem;height:2.2rem;border-radius:50%;background:var(--pr);color:var(--prt);display:grid;place-items:center;font-weight:800}
+label{font-weight:700;display:block;margin:.6rem 0 .2rem}
+input[type=number]{font:inherit;width:100%;min-height:44px;padding:.4rem .7rem;border:2px solid var(--bd);border-radius:.6rem;background:var(--bg);color:var(--tx)}
+.res{font-size:1.5rem;font-weight:800;margin:.6rem 0 0}
+.meter{height:1.6rem;border:2px solid var(--tx);border-radius:1rem;overflow:hidden;background:var(--bg);margin:.5rem 0}
+.meter i{display:block;height:100%;background:repeating-linear-gradient(45deg,var(--pr) 0 10px,var(--ac) 10px 20px)}
+fieldset{border:2px solid var(--bd);border-radius:1rem;margin:0 0 1rem;padding:.8rem 1rem;background:var(--sf)}
+legend{font-weight:800;padding:0 .4rem}
+fieldset label{display:flex;gap:.6rem;align-items:center;font-weight:500;min-height:44px;margin:0}
+fieldset input{width:1.4rem;height:1.4rem;accent-color:var(--pr)}
+.tips{list-style:none;padding:0}
+.tips li{padding:.4rem 0}
+.emo{display:flex;gap:.6rem;flex-wrap:wrap}
+.emo button{display:flex;flex-direction:column;align-items:center;font-size:.9rem;padding:.6rem .8rem;min-width:5.2rem}
+.emo button span{font-size:2.4rem;line-height:1}
+footer{border-top:2px solid var(--bd);padding:1.5rem 0 2.5rem;color:var(--mu);background:var(--sf)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+@media(max-width:44rem){.hero{grid-template-columns:1fr}.hero h1{font-size:1.8rem}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+.logo{width:3rem;height:3rem;border-radius:50%;background:#fff;border:2px solid var(--bd);object-fit:cover;flex:none}
+.brand em{font-style:normal;color:var(--ac)}
+header.top{position:sticky}header.top::after{content:"";position:absolute;left:0;right:0;bottom:-4px;height:4px;background:linear-gradient(90deg,var(--pr),var(--ac))}
+.hero{margin-top:1.5rem;padding:2rem 2rem;background:var(--hg);color:var(--ht);border-radius:1.6rem;box-shadow:var(--sh);gap:1rem}
+.hero h1{font-size:2.4rem;color:var(--ht)}.hero p{color:var(--ht);opacity:.95}
+.hero .tag{color:#fff;border-color:#fff;background:rgba(255,255,255,.12)}
+.hero .btn{background:#fff;color:#0a56a3;border-color:#fff;text-decoration:none;display:inline-flex;align-items:center;margin:.2rem .3rem .2rem 0}
+.hero .btn.ghost{background:transparent;color:#fff}
+.hr{display:grid;place-items:center}
+.mascot{width:min(18rem,70vw);height:auto;aspect-ratio:1;border-radius:50%;background:#fff;border:6px solid rgba(255,255,255,.7);box-shadow:0 10px 30px rgba(0,0,0,.25)}
+[data-theme="contrast"] .hero{border:3px solid #fff}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+@media(prefers-reduced-motion:no-preference){.mascot{animation:bob 3.2s ease-in-out infinite}}
+.chips{display:grid;gap:.8rem;grid-template-columns:repeat(auto-fit,minmax(11rem,1fr));margin-top:1rem}
+.chip{background:var(--sf);border:2px solid var(--bd);border-radius:1rem;padding:.8rem 1rem;font-weight:700;display:flex;gap:.6rem;align-items:center;box-shadow:var(--sh)}
+.chip span{font-size:1.6rem}
+h2::after{content:"";display:block;width:3.5rem;height:.3rem;border-radius:.3rem;background:linear-gradient(90deg,var(--pr),var(--ac));margin-top:.3rem}
+details,.card,.steps li,fieldset{box-shadow:var(--sh)}
+details{border-left:8px solid var(--pr)}details:nth-child(even){border-left-color:var(--ac)}
+.steps li::before{background:linear-gradient(135deg,var(--pr),var(--ac));color:var(--prt)}
+.card{border-radius:1.2rem}
+@media(max-width:44rem){.hero{padding:1.4rem 1rem}.hero h1{font-size:1.8rem}}
+
+.vbox{aspect-ratio:16/9;width:100%;background:var(--bd);border-radius:1rem;overflow:hidden;display:grid;place-items:center}
+.vbox iframe{width:100%;height:100%;border:0}
+.srow{display:grid;grid-template-columns:9rem 1fr 6rem;gap:.6rem;align-items:center;margin:.3rem 0}
+.srow .meter{margin:0}
+h3{margin:1.2rem 0 .6rem}
+@media(max-width:44rem){.srow{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Үндсэн агуулга руу очих</a>
+<header class="top"><div class="wrap bar">
+<a class="brand" href="#top" aria-label="FinancialKitten — нүүр хуудас">
+<img class="logo" src="data:image/webp;base64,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" alt="FinancialKitten лого: мөнгө барьсан цагаан муур" width="48" height="48">
+<span>Financial<em>Kitten</em></span></a>
+<nav aria-label="Үндсэн цэс"><ul>
+<li><a href="#guide">Заавар</a></li><li><a href="#lessons">Хичээл</a></li><li><a href="#video">Видео</a></li><li><a href="#calc">Тооцоолуур</a></li><li><a href="#survey">Судалгаа</a></li><li><a href="#rate">Үнэлгээ</a></li></ul></nav>
+<button id="refresh" aria-label="Хуудсыг шинэчлэх">🔄 Шинэчлэх</button>
+</div></header>
+
+<div class="a11y" role="region" aria-label="Хүртээмжийн тохиргоо"><div class="wrap">
+<div class="grp" role="group" aria-label="Үсгийн хэмжээ"><b>Үсэг:</b>
+<button id="fm" aria-label="Үсгийг багасгах">А−</button><button id="fr" aria-label="Үсгийн хэмжээг анхны болгох">А</button><button id="fp" aria-label="Үсгийг томруулах">А+</button></div>
+<div class="grp" role="group" aria-label="Өнгөний горим"><b>Горим:</b>
+<button data-t="light" aria-pressed="false">☀️ Тод</button><button data-t="dark" aria-pressed="false">🌙 Харанхуй</button><button data-t="contrast" aria-pressed="false">◐ Өндөр тодрол</button></div>
+<div class="grp"><button id="sp" aria-pressed="false">↔ Зайтай текст</button><button id="rs">↺ Тохиргоог арилгах</button></div>
+</div></div>
+
+<main id="main" class="wrap">
+<div class="hero" id="top">
+<div class="hl"><span class="tag">🐾 Санхүүгийн боловсрол — хүн бүрт</span>
+<h1>FinancialKitten-тэй хамт мөнгөө ухаалгаар удирд</h1>
+<p>Төсөв, хуримтлал, зээл, хөрөнгө оруулалт, залилангаас сэргийлэх талаар энгийн, ойлгомжтой хичээл. Том үсэг, харанхуй болон өндөр тодролтой горимоор бүх хүнд нээлттэй.</p>
+<p><a class="btn" href="#lessons">📚 Суралцаж эхлэх</a> <a class="btn ghost" href="#calc">🧮 Тооцоолуур</a></p></div>
+<div class="hr"><img class="mascot" src="data:image/webp;base64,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" alt="FinancialKitten: мөнгөний боодол барьсан баяртай цагаан муур" width="288" height="288"></div></div>
+<div class="chips" aria-label="Товч мэдээлэл"><div class="chip"><span aria-hidden="true">🌱</span>6 богино хичээл</div><div class="chip"><span aria-hidden="true">🧮</span>Хуримтлалын тооцоолуур</div><div class="chip"><span aria-hidden="true">📝</span>5 асуултай судалгаа</div><div class="chip"><span aria-hidden="true">😊</span>Эможигоор үнэлгээ</div></div>
+
+<section id="guide"><h2>📖 Сайтыг ашиглах заавар</h2><p class="lead">Дөрвөн алхамаар бүх боломжийг ашиглаарай.</p>
+<ol class="steps">
+<li><div><b>Үсгийн хэмжээг өөрчлөх.</b> Дээд хэсгийн <b>А−</b>, <b>А</b>, <b>А+</b> товчоор үсгийг багасгаж, томруулна. «Зайтай текст» нь мөр, үсэг хоорондын зайг нэмнэ.</div></li>
+<li><div><b>Горим сонгох.</b> «Тод», «Харанхуй», «Өндөр тодрол» гэсэн гурван горим бий. Мэдээллийг зөвхөн өнгөөр биш тэмдэг, бичвэр, зураасаар бас ялгасан тул өнгө ялгахад бэрхшээлтэй хүнд ч тохиромжтой.</div></li>
+<li><div><b>Товчлуур, гар ашиглах.</b> Tab товчоор шилжиж, Enter эсвэл Space дарж сонгоно. Хичээлийн гарчигийг дарвал дэлгэрэнгүй нээгдэнэ.</div></li>
+<li><div><b>Шинэчлэх.</b> «🔄 Шинэчлэх» товч хуудсыг дахин ачаална. Таны сонгосон үсэг, горим хадгалагдана. Тохиргоог анхных руу буцаахдаа «↺ Тохиргоог арилгах» товчийг дарна.</div></li><li><div><b>Видео үзэх.</b> «Видео» хэсгээс сэдвээ сонгоод «▶ Видео тоглуулах» товчийг дарна. Тоглохгүй бол «YouTube дээр нээх» холбоосыг ашиглана.</div></li>
+<li><div><b>Тооцоолуур.</b> Сар бүрийн хадгаламж, жилийн хүү, хугацаагаа бичээд «Тооцоолох» дар. Нийт дүн болон хүүгийн орлого гарна.</div></li>
+<li><div><b>Судалгаа.</b> 5 асуултад хариулаад «Дүн харах» дарна. Оноо болон зөвлөмж гарна.</div></li>
+<li><div><b>Үнэлгээ өгөх.</b> Сайтыг ашигласан сэтгэгдлээ таван эможигийн нэгээр илэрхийл.</div></li></ol>
+<h3>❓ Түгээмэл асуулт</h3>
+<div class="grid">
+<details><summary>Миний хариулт хаана хадгалагдах вэ?</summary><p>Таны сонголт, оноо төхөөрөмж дээр хадгалагдана. Өгөгдлийн сан холбосон үед үнэлгээ, оноо нэргүйгээр илгээгдэж, нийт дүн гарна. Нэр, и-мэйл асуухгүй.</p></details>
+<details><summary>Видео тоглохгүй байна</summary><p>Интернэт, хөтөчөө шалгаж, дахин оролд. Эсвэл «YouTube дээр нээх» холбоосоор шууд үзнэ. Хадмал байгаа бол YouTube-ийн тохиргоонд асаана.</p></details>
+<details><summary>Гараар хэрхэн удирдах вэ?</summary><p>Tab товчоор дараагийн, Shift+Tab-аар өмнөх зүйл рүү шилжинэ. Enter эсвэл Space-ээр товч дарж, хичээлийн гарчгийг нээнэ.</p></details>
+<details><summary>Тохиргоо арилгахад юу болох вэ?</summary><p>«↺ Тохиргоог арилгах» нь үсгийн хэмжээ, горим, зайг анхных руу буцаана. Судалгаа, үнэлгээ устахгүй.</p></details>
+</div></section>
+
+<section id="lessons"><h2>📚 Хичээлүүд</h2><p class="lead">Гарчиг дээр дарж дэлгэрэнгүйг нээнэ үү.</p>
+<div class="grid">
+<details><summary>💰 1. Төсөв зохиох</summary><p>Орлого, зарлагаа бичиж, юунд хэдийг зарцуулдгаа мэдэх нь эхний алхам.</p><ul><li><b>50/30/20 дүрэм:</b> орлогын 50% шаардлагатай зардал, 30% хүсэл, 20% хуримтлал, өр төлбөр.</li><li>Сар бүр апп эсвэл дэвтэрт тэмдэглэ.</li></ul></details>
+<details><summary>🐷 2. Хуримтлал, аюулгүй сан</summary><p>Гэнэтийн зардалд зориулсан нөөц сан бүрдүүл.</p><ul><li>Зорилго: 3–6 сарын зардлын хэмжээний сан.</li><li>Цалин ороход эхлээд хадгаламжаа салгаж тавь.</li><li>Бага дүнгээс ч эхэлж болно, тогтмол байх нь чухал.</li></ul></details>
+<details><summary>🏦 3. Зээлийг ухаалгаар авах</summary><p>Зээл авахаас өмнө нийт төлөх дүн, хүү, торгуулийг мэд.</p><ul><li>Сарын төлбөр орлогын 35–40%-иас хэтрэхгүй байх нь ерөнхий зөвлөмж.</li><li>Хэд хэдэн банк, ББСБ-ын нөхцөлийг харьцуул.</li><li>Гэрээг бүтнээр нь уншиж, ойлгоогүйгээ асуу.</li></ul></details>
+<details><summary>📈 4. Хөрөнгө оруулалтын үндэс</summary><p>Өндөр өгөөжтэй бол эрсдэл ч өндөр байдаг.</p><ul><li>Бүх мөнгөө нэг газар бүү тавь, олон салбарт тарааж оруул.</li><li>Ойлгоогүй зүйлдээ хөрөнгө бүү оруул.</li><li>Урт хугацаа, нийлмэл өсөлт чамд ашигтай.</li></ul></details>
+<details><summary>🛡️ 5. Залилангаас сэргийлэх</summary><ul><li>Картын ПИН, SMS нууц кодоо хэнд ч бүү хэл, банкны ажилтан ч асуухгүй.</li><li>«Богино хугацаанд хэд дахин олно» гэсэн амлалтаас болгоомжил.</li><li>Сэжигтэй линк, дугаарт хариу өгөхгүй.</li></ul></details>
+<details><summary>☂️ 6. Даатгал</summary><p>Даатгал нь том алдагдлаас хамгаалдаг.</p><ul><li>Эрүүл мэнд, орон сууц, тээврийн хэрэгслийн даатгалыг авч үз.</li><li>Хамрах хүрээ, хасагдах нөхцөлийг нягтал.</li></ul></details>
+</div></section>
+
+<section id="video"><h2>🎬 Видео хичээл</h2><p class="lead">Монголбанкны «Санхүүгийн боловсрол» аяны YouTube хичээлүүд. Сонгоод тоглуулна уу.</p>
+<div class="card"><div id="vbox" class="vbox"><button class="pri" id="vplay">▶ Видео тоглуулах</button></div>
+<p id="vtitle" class="res" style="font-size:1.15rem"></p>
+<div class="grp" id="vlist" role="group" aria-label="Видео сонгох"></div>
+<p><a id="vlink" href="https://www.youtube.com/@mongolbankmn" target="_blank" rel="noopener">▶ YouTube дээр нээх ↗</a></p></div></section>
+
+<section id="calc"><h2>🧮 Хуримтлалын тооцоолуур</h2><p class="lead">Сар бүр хадгалсан мөнгө хэдэн жилд хэр өсөхийг тооц (нийлмэл хүүтэй, ойролцоо).</p>
+<div class="card" style="max-width:32rem">
+<label for="c1">Сар бүр хадгалах (₮)</label><input id="c1" type="number" min="0" value="200000" inputmode="numeric">
+<label for="c2">Жилийн хүү (%)</label><input id="c2" type="number" min="0" max="100" step="0.1" value="10" inputmode="decimal">
+<label for="c3">Хугацаа (жил)</label><input id="c3" type="number" min="1" max="60" value="5" inputmode="numeric">
+<button class="pri" id="cb" style="margin-top:1rem">Тооцоолох</button>
+<div aria-live="polite"><p class="res" id="cr"></p><p id="cd" class="lead"></p><div class="meter" id="cm" role="img" aria-label="Нийт дүн дэх өөрийн хуримтлал ба хүүгийн харьцаа"><i style="width:0"></i></div><p id="cl" class="lead"></p></div></div></section>
+
+<section id="survey"><h2>📝 Миний санхүүгийн мэдлэг: жижиг судалгаа</h2><p class="lead">Таван асуултад шударгаар хариул. Хариулт таны төхөөрөмж дээр л үлдэнэ.</p>
+<form id="sf" class="" onsubmit="return false"></form>
+<button class="pri" id="sb">Дүн харах</button>
+<div id="sr" aria-live="polite" style="margin-top:1rem"></div></section>
+
+<section id="rate"><h2>😊 Манай сайтыг үнэлээрэй</h2><p class="lead">Энэ сайтыг ашиглахад хэр байсан бэ?</p>
+<div class="emo" role="group" aria-label="Эможигоор үнэлгээ өгөх" id="emo"></div>
+<p id="rm" aria-live="polite" class="res" style="font-size:1.2rem"></p>
+<h3>📊 Бүх хэрэглэгчдийн дүн</h3><p id="dbstat" class="lead"></p><div id="stats" aria-live="polite"></div></section>
+</main>
+
+<footer><div class="wrap"><b>FinancialKitten</b> 🐾 — санхүүгийн боловсрол бүх хүнд. Энэ сайт нь ерөнхий мэдээлэл өгөх зорилготой бөгөөд хувийн санхүүгийн зөвлөгөө биш. Чухал шийдвэр гаргахдаа мэргэжлийн санхүүгийн зөвлөхтэй ярилцаарай. Видео хичээлүүд Монголбанк болон бусад эздийн YouTube сувгийнх бөгөөд зохиогчийн эрх тэдэнд хамаарна.</div></footer>
+
+<script src="config.js"></script>
+<script>
+(function(){
+var R=document.documentElement,S={fs:100,t:'',sp:0};
+function ld(k){try{return localStorage.getItem(k)}catch(e){return null}}
+function sv(k,v){try{localStorage.setItem(k,v)}catch(e){}}
+function dl(k){try{localStorage.removeItem(k)}catch(e){}}
+try{var j=JSON.parse(ld('mm-set')||'null');if(j)S=j}catch(e){}
+function ap(){R.style.setProperty('--fs',S.fs+'%');
+ if(S.t)R.setAttribute('data-theme',S.t);else R.removeAttribute('data-theme');
+ R.setAttribute('data-space',S.sp?'1':'0');
+ document.querySelectorAll('[data-t]').forEach(function(b){b.setAttribute('aria-pressed',String(b.dataset.t===S.t))});
+ document.getElementById('sp').setAttribute('aria-pressed',String(!!S.sp));
+ sv('mm-set',JSON.stringify(S))}
+function $(i){return document.getElementById(i)}
+$('fp').onclick=function(){S.fs=Math.min(200,S.fs+15);ap()};
+$('fm').onclick=function(){S.fs=Math.max(80,S.fs-15);ap()};
+$('fr').onclick=function(){S.fs=100;ap()};
+document.querySelectorAll('[data-t]').forEach(function(b){b.onclick=function(){S.t=b.dataset.t;ap()}});
+$('sp').onclick=function(){S.sp=S.sp?0:1;ap()};
+$('rs').onclick=function(){S={fs:100,t:'',sp:0};ap()};
+$('refresh').onclick=function(){try{location.reload()}catch(e){window.scrollTo(0,0)}};
+ap();
+
+function fmt(n){return Math.round(n).toString().replace(/\B(?=(\d{3})+(?!\d))/g,' ')+' ₮'}
+function calc(){var m=+$('c1').value||0,r=(+$('c2').value||0)/100/12,y=Math.max(1,Math.min(60,+$('c3').value||1)),n=y*12;
+ var fv=r?m*((Math.pow(1+r,n)-1)/r):m*n,dep=m*n,gain=fv-dep;
+ $('cr').textContent='Нийт: '+fmt(fv);
+ $('cd').textContent='Таны хуримтлуулсан: '+fmt(dep)+' · Хүүгийн өсөлт: '+fmt(gain);
+ var p=fv?Math.round(dep/fv*100):100;
+ $('cm').firstChild.style.width=p+'%';
+ $('cl').textContent='Зураасгүй хэсэг (зүүн) — таны хийсэн хуримтлал '+p+'%, зураастай/өнгөт хэсгийн үлдсэн талд хүүгийн орлого '+(100-p)+'%.';
+ $('cm').firstChild.style.background='linear-gradient(90deg,var(--pr) '+0+'%,var(--pr) 100%)';
+ $('cm').style.background='repeating-linear-gradient(45deg,var(--ac) 0 10px,var(--bg) 10px 20px)'}
+$('cb').onclick=calc;calc();
+
+var Q=[
+['Орлого, зарлагаа хэр тогтмол тэмдэглэдэг вэ?',['Тогтмол тэмдэглэдэг','Заримдаа','Огт тэмдэглэдэггүй'],'Сар бүр орлого, зарлагаа тэмдэглэж эхэл — энэ нь төсвийн суурь.'],
+['Орлогынхоо хэдэн хувийг хэмнэдэг вэ?',['10% ба түүнээс дээш','1–10%','Хэмнэдэггүй'],'Цалин ортол хадгаламжаа эхэлж салгаж тавьж үз, 5–10%-иас ч эхэлж болно.'],
+['Гэнэтийн зардалд зориулсан нөөц сан байгаа юу?',['3+ сарын зардлын хэмжээтэй','1 сар хүртэл','Байхгүй'],'3–6 сарын зардлын хэмжээний аюулгүй сан бүрдүүлэхийг зорь.'],
+['Зээл авахаасаа өмнө нийт өртөг, хүүг тооцдог уу?',['Үргэлж','Заримдаа','Тооцдоггүй'],'Зээлийн гэрээнд нийт төлөх дүн, торгуулийг шалгаж, хэд хэдэн байгууллагыг харьцуул.'],
+['Санхүүгийн залилангаас сэргийлэх мэдлэг?',['Сайн мэднэ','Бага зэрэг','Мэдэхгүй'],'ПИН, нууц кодоо хэнд ч бүү хэл; сэжигтэй линкийг бүү нээ.']];
+var sf=$('sf');
+Q.forEach(function(q,i){var f=document.createElement('fieldset'),l=document.createElement('legend');l.textContent=(i+1)+'. '+q[0];f.appendChild(l);
+ q[1].forEach(function(o,k){var lb=document.createElement('label'),inp=document.createElement('input');inp.type='radio';inp.name='q'+i;inp.value=2-k;lb.appendChild(inp);lb.appendChild(document.createTextNode(o));f.appendChild(lb)});sf.appendChild(f)});
+$('sb').onclick=function(){var sc=0,tips=[],miss=0,ans=[];
+ Q.forEach(function(q,i){var c=sf.querySelector('input[name=q'+i+']:checked');if(!c){miss++;return}sc+=+c.value;ans[i]=+c.value;if(+c.value<2)tips.push(q[2])});
+ var out=$('sr');
+ if(miss){out.innerHTML='<p class="res">⚠️ Бүх '+Q.length+' асуултад хариулна уу ('+miss+' үлдсэн).</p>';return}
+ var lv=sc>=8?'😸 Сайн түвшин':sc>=5?'🐱 Дунд түвшин':'🐾 Суралцах эхлэл';
+ var pc=sc*10;
+ out.innerHTML='<div class="card"><p class="res">'+lv+' — '+sc+'/10</p><div class="meter" role="img" aria-label="Оноо '+sc+'/10"><i style="width:'+pc+'%"></i></div><p>Зураастай хэсэг нь таны оноо ('+pc+'%).</p>'+
+ (tips.length?'<h3>💡 Зөвлөмж</h3><ul class="tips">'+tips.map(function(t){return'<li>💡 '+t+'</li>'}).join('')+'</ul>':'<p>✅ Маш сайн! Бүх асуултад хамгийн сайн хариулсан байна.</p>')+'</div>';
+ sv('mm-score',String(sc));dbSend('survey_results',{score:sc,answers:ans},loadStats);out.scrollIntoView({block:'nearest'})};
+
+var E=[['😡','Маш муу'],['🙁','Муу'],['😐','Дунд'],['🙂','Сайн'],['😍','Маш сайн']];
+function rm(v){$('rm').textContent=v==null?'':'Баярлалаа! Таны үнэлгээ: '+E[v][0]+' '+E[v][1]}
+E.forEach(function(e,i){var b=document.createElement('button');b.type='button';b.setAttribute('aria-pressed','false');b.innerHTML='<span aria-hidden="true">'+e[0]+'</span>'+e[1];
+ b.onclick=function(){document.querySelectorAll('#emo button').forEach(function(x){x.setAttribute('aria-pressed','false')});b.setAttribute('aria-pressed','true');sv('mm-rate',String(i));rm(i);if(!ld('mm-rate-sent'))dbSend('ratings',{rating:i+1},function(){sv('mm-rate-sent','1');loadStats()})};$('emo').appendChild(b)});
+var r0=ld('mm-rate');if(r0!==null&&E[+r0]){$('emo').children[+r0].setAttribute('aria-pressed','true');rm(+r0)}
+
+function cfg(){var c=window.FK_CONFIG||{};return(c.SUPABASE_URL&&c.SUPABASE_ANON_KEY)?c:null}
+function dbUrl(c,p){return c.SUPABASE_URL.replace(/\/$/,'')+'/rest/v1/'+p}
+function dbH(c){return{apikey:c.SUPABASE_ANON_KEY,Authorization:'Bearer '+c.SUPABASE_ANON_KEY,'Content-Type':'application/json'}}
+function dbSend(tb,row,ok){var c=cfg();if(!c)return;var h=dbH(c);h.Prefer='return=minimal';
+ fetch(dbUrl(c,tb),{method:'POST',headers:h,body:JSON.stringify(row)}).then(function(r){if(!r.ok)throw 0;if(ok)ok()}).catch(function(){$('dbstat').textContent='⚠️ Өгөгдлийн сан руу илгээж чадсангүй. Таны хариулт төхөөрөмж дээр хадгалагдсан.'})}
+function loadStats(){var c=cfg(),box=$('stats');
+ if(!c){$('dbstat').textContent='💾 Локал горим: өгөгдлийн сан холбогдоогүй тул таны хариулт зөвхөн энэ төхөөрөмжид хадгалагдана.';box.innerHTML='';return}
+ $('dbstat').textContent='☁️ Өгөгдлийн сан холбогдсон. Хариулт нэргүйгээр хадгалагдана.';
+ fetch(dbUrl(c,'rpc/get_stats'),{method:'POST',headers:dbH(c),body:'{}'}).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(d){
+  var rc=d.rating_counts||[0,0,0,0,0],tot=rc.reduce(function(a,b){return a+b},0),h='';
+  E.forEach(function(e,i){var n=rc[i]||0,p=tot?Math.round(n/tot*100):0;h+='<div class="srow"><span>'+e[0]+' '+e[1]+'</span><div class="meter" role="img" aria-label="'+e[1]+': '+n+' ('+p+'%)"><i style="width:'+p+'%"></i></div><b>'+n+' ('+p+'%)</b></div>'});
+  h+='<p>📝 Судалгаанд '+(d.survey_count||0)+' хүн оролцсон'+(d.survey_avg!=null?', дундаж оноо '+d.survey_avg+'/10':'')+'.</p>';box.innerHTML=h
+ }).catch(function(){box.textContent='⚠️ Нийт дүнг ачаалж чадсангүй.'})}
+loadStats();
+
+var V=(window.FK_CONFIG&&window.FK_CONFIG.VIDEOS)||[{id:'Z_IdWF_K6a0',t:'Санхүүгийн боловсрол яагаад чухал вэ?'},{id:'KA810CNv_cs',t:'Санхүүгийн луйвар'},{id:'8Q0Iw7lQjLE',t:'Төлбөрийн систем'}];
+var cv=0,pl=false;
+function vplay(){pl=true;var b=$('vbox');b.innerHTML='';var f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/'+V[cv].id+'?autoplay=1&rel=0';f.title=V[cv].t;f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;b.appendChild(f)}
+function vshow(){var v=V[cv];$('vtitle').textContent='🎬 '+v.t;$('vlink').href='https://www.youtube.com/watch?v='+v.id;
+ Array.prototype.forEach.call($('vlist').children,function(b,i){b.setAttribute('aria-pressed',String(i===cv))});if(pl)vplay()}
+V.forEach(function(v,i){var b=document.createElement('button');b.type='button';b.textContent=(i+1)+'. '+v.t;b.onclick=function(){cv=i;vshow()};$('vlist').appendChild(b)});
+$('vplay').onclick=vplay;vshow();
+})();
+</script>
+</body>
+</html>
